@@ -2,7 +2,7 @@
 
 The flowchart shows the full path from opening the site to reaching your dashboard.
 
-![System process flowchart](images/flowchart.png){ width="560" }
+![System process flowchart](images/flowchart.png){ width="680" }
 
 *Figure 3. Account request, approval, and sign-in flow.*
 
