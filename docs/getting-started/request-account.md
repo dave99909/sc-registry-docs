@@ -9,6 +9,9 @@ Get these ready:
 - Your full name, position, contact number, and email address.
 - A signed Service Request Form. You can download a blank copy on the sign-up page.
 
+!!! warning "The Service Request Form is required"
+    You cannot submit your request without uploading the signed form.
+
 ![Create Account form with numbered parts](../images/register_annotated.png){ width="480" }
 
 *Figure 1. The Create Account form.*
@@ -23,8 +26,8 @@ Get these ready:
 6. Type your contact number and your email address.
 7. Under **Service Request Form**, click **Download the Service Request Form**. *(item 4)*
 8. Print the form, fill it out, and sign it.
-9. Click **Choose File** and select the signed form. *(item 5)*
-10. Type a username and a password.
+9. Click **Choose File** and select the signed form. This step is required. *(item 5)*
+10. Type a username and a password. Your username is the name you will use to sign in. It does not need to match your position.
 11. Type the same password again in the **Confirm password** box.
 12. Click **Submit for Approval**.
 
