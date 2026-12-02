@@ -1,12 +1,10 @@
 # How the System Works
 
-The flowchart shows the full path from opening the site to reaching your dashboard.
+The flowchart shows the full path from opening the site to reaching your dashboard. There are three checks along the way:
 
-![System process flowchart](images/flowchart.png){ width="680" }
-
-*Figure 3. Account request, approval, and sign-in flow.*
-
-## Reading the flowchart
+1. **File type and size.** The form upload must be a .docx, a PDF, or an image of 10 MB or less.
+2. **Approval.** The provincial admin must approve your request.
+3. **Sign-in.** Your username and password must match, and your account must be active.
 
 | Shape | Meaning |
 |---|---|
@@ -15,8 +13,6 @@ The flowchart shows the full path from opening the site to reaching your dashboa
 | Parallelogram | You type information |
 | Diamond | A yes-or-no check |
 
-There are three checks in the flow:
+![System process flowchart](images/flowchart.png){ width="680" }
 
-1. **File type and size.** The form upload must be a .docx, a PDF, or an image of 10 MB or less.
-2. **Approval.** The provincial admin must approve your request.
-3. **Sign-in.** Your username and password must match, and your account must be active.
+*Figure 3. Account request, approval, and sign-in flow.*
