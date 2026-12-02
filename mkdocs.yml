@@ -1,0 +1,32 @@
+site_name: SC Registry User Manual
+site_description: User manual for the ZamboSur Senior Citizens Registry System
+site_author: Byte Force (Madrazo, Adlao, Balucos)
+copyright: J.H. Cerilles State College, School of Computing Studies, 2026
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    primary: indigo
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Request an Account: getting-started/request-account.md
+      - Sign In: getting-started/sign-in.md
+  - How the System Works: workflow.md
+  - Troubleshooting: troubleshooting.md
+  - Glossary: glossary.md
