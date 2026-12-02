@@ -33,4 +33,4 @@ Get these ready:
 
 ## What happens next
 
-The provincial admin checks your form and your details. You cannot sign in until the admin approves your account. After approval, you will only see the records of your own municipality.
+The provincial admin checks your form and your details. You cannot sign in until the provincial admin approves your account. After approval, you will only see the records of your own municipality.

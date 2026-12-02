@@ -7,7 +7,7 @@ SC Registry is the web-based Senior Citizens Registry System of the Province of 
 | User | What they do in the system |
 |---|---|
 | Municipal OSCA staff | Add and update the records of seniors in their own municipality. |
-| Provincial OSCA admin | Approve staff accounts and view records from all municipalities. |
+| Provincial admin | Approve staff accounts and view records from all municipalities. |
 
 ## What you need
 

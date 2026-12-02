@@ -24,6 +24,9 @@ def convert(md, path):
             continue
         out.append(lines[i]); i += 1
     md = "\n".join(out)
+    # PDF: use the italic "Figure N." line as the real caption, so it is not printed twice
+    md = re.sub(r'!\[[^\]]*\]\(([^)]+)\)(\{[^}]*\})?\s*\n\s*\n\*(Figure \d+\.[^*]+)\*',
+                lambda m: f"![{m.group(3)}]({m.group(1)}){m.group(2) or ''}", md)
     # fix image paths so pandoc finds them from the project root
     base = (root / "docs" / path).parent
     md = re.sub(r'\]\((?!http)([^)]+\.png)\)',
